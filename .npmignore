@@ -1,0 +1,31 @@
+# Source files
+src/
+tests/
+examples/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+.eslintrc.js
+.prettierrc
+
+# Development files
+*.test.ts
+*.spec.ts
+.vscode/
+.idea/
+
+# Build artifacts
+node_modules/
+*.log
+*.tgz
+
+# Git
+.git/
+.gitignore
+.github/
+
+# Documentation (keep README.md)
+docs/
+*.draft.md

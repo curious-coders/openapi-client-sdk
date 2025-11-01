@@ -1,0 +1,74 @@
+{
+  "name": "@curious-coders/openapi-client-sdk",
+  "version": "0.1.0",
+  "description": "Type-safe OpenAPI/Swagger client sdk generator with support for multiple HTTP adapters (fetch, axios)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest --coverage",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm typecheck && pnpm build"
+  },
+  "keywords": [
+    "curious-coder",
+    "openapi",
+    "swagger",
+    "scalar",
+    "typescript",
+    "api-client",
+    "type-safe",
+    "rest-client",
+    "http-client",
+    "fetch",
+    "axios",
+    "api",
+    "sdk"
+  ],
+  "author": "Curious Coder",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/curious-coders/openapi-client-sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/curious-coders/openapi-client-sdk/issues"
+  },
+  "homepage": "https://github.com/curious-coders/openapi-client-sdk#readme",
+  "peerDependencies": {
+    "openapi-typescript": "^6.0.0 || ^7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "axios": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "@vitest/ui": "^4.0.6",
+    "openapi-typescript": "^7.10.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.6"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
